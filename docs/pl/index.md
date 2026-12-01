@@ -206,19 +206,86 @@ auto pred = clf.<span class="hl-green">calculateMostProbableClass</span>(rec);</
         </a>
       </div>
     </div>
+  </section>
 
-    <div class="dm-research-note">
-      <div>
-        <div class="dm-research-label">Szablon i notatka inżynierska</div>
-        <div>
-          <span class="dm-research-title">Cpp_CMake_template</span> — szablon projektu C++20 i CMake 3.25+ z dołączonym tutorialem migracji qmake / Qt 5 → CMake / Qt 6, wycinkiem referencyjnym i sondami <code>qmig</code>
+  <section class="dm-section" id="research">
+    <h2 class="dm-kicker shiny-sec">Kod badawczy open source</h2>
+    <h3 class="dm-section-title">Odporne zespoły drzew decyzyjnych</h3>
+
+    <div class="dm-projects-grid">
+      <div class="dm-project-item">
+        <div class="dm-project-meta">
+          <div class="dm-project-info">
+            <h4>xgboost-robust — Robust Trees for XGBoost 1.7</h4>
+            <span>RobustTrees (Chen i in., ICML 2019) przeniesione z XGBoost 0.72 na linię 1.7; predykcje identyczne bit w bit z oryginałem we wszystkich testowanych przypadkach</span>
+          </div>
+          <div class="dm-project-actions">
+            <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/xgboost-robust" aria-label="Repozytorium GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12L18.3431 17.6569L16.9289 16.2426L21.1716 12L16.9289 7.75736L18.3431 6.34315L24 12ZM2.82843 12L7.07107 16.2426L5.65685 17.6569L0 12L5.65685 6.34315L7.07107 7.75736L2.82843 12ZM9.78845 21H7.66009L14.2116 3H16.3399L9.78845 21Z" /></svg>
+            </a>
+            <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1902.10660" aria-label="Oryginalna publikacja w arXiv">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z" /></svg>
+            </a>
+          </div>
         </div>
+        <a class="dm-project-preview" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/xgboost-robust">
+          <div class="dm-preview-top"><span>C++ · PYTHON · XGBOOST 1.7.6</span><span class="dm-preview-badge">APACHE-2.0</span></div>
+          <pre class="dm-preview-code"><code>clf = <span class="hl-green">XGBClassifier</span>(
+    tree_method=<span class="hl-green">"robust_exact"</span>,
+    robust_eps=<span class="hl-green">0.3</span>)
+clf.fit(X_train, y_train)</code></pre>
+        </a>
       </div>
-      <div class="dm-research-links">
-        <a target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Cpp_CMake_template">Repozytorium ↗</a>
-        <a target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Cpp_CMake_template/blob/master/docs/qmake-cmake-guide.pl.md">Tutorial migracji ↗</a>
-        <a target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Cpp_CMake_template/tree/master/examples/qmake-migration">Wycinek referencyjny ↗</a>
-        <a target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Cpp_CMake_template/tree/master/tools/qmake-migration-kit">Sondy qmig ↗</a>
+
+      <div class="dm-project-item">
+        <div class="dm-project-meta">
+          <div class="dm-project-info">
+            <h4>scikit-learn-robustDT — Robust Trees for scikit-learn 1.2</h4>
+            <span>Odporny splitter (fork robustDT) przeniesiony ze snapshotu scikit-learn 0.21 na 1.2; te same drzewa co oryginalny fork, nieobsługiwane użycia zgłaszają błąd</span>
+          </div>
+          <div class="dm-project-actions">
+            <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/scikit-learn-robustDT" aria-label="Repozytorium GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12L18.3431 17.6569L16.9289 16.2426L21.1716 12L16.9289 7.75736L18.3431 6.34315L24 12ZM2.82843 12L7.07107 16.2426L5.65685 17.6569L0 12L5.65685 6.34315L7.07107 7.75736L2.82843 12ZM9.78845 21H7.66009L14.2116 3H16.3399L9.78845 21Z" /></svg>
+            </a>
+            <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/1902.10660" aria-label="Oryginalna publikacja w arXiv">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z" /></svg>
+            </a>
+          </div>
+        </div>
+        <a class="dm-project-preview" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/scikit-learn-robustDT">
+          <div class="dm-preview-top"><span>CYTHON · PYTHON · SCIKIT-LEARN 1.2.2</span><span class="dm-preview-badge">BSD-3-CLAUSE</span></div>
+          <pre class="dm-preview-code"><code>forest = <span class="hl-green">RandomForestClassifier</span>(
+    splitter=<span class="hl-green">"robust"</span>, eps=<span class="hl-green">0.3</span>,
+    n_jobs=<span class="hl-green">-1</span>)
+forest.fit(X_train, y_train)</code></pre>
+        </a>
+      </div>
+      <div class="dm-project-item" style="grid-column: 1 / -1;">
+        <div class="dm-project-meta">
+          <div class="dm-project-info">
+            <div class="dm-research-label">Szablon i notatka inżynierska</div>
+            <h4>Cpp_CMake_template — szablon C++20 i CMake 3.25+</h4>
+            <span>Szablon projektu z dołączonym tutorialem migracji qmake / Qt 5 → CMake / Qt 6, wycinkiem referencyjnym i sondami <code>qmig</code></span>
+            <div class="dm-research-links" style="margin-top: 10px;">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Cpp_CMake_template">Repozytorium ↗</a>
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Cpp_CMake_template/blob/master/docs/qmake-cmake-guide.pl.md">Tutorial migracji ↗</a>
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Cpp_CMake_template/tree/master/examples/qmake-migration">Wycinek referencyjny ↗</a>
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Cpp_CMake_template/tree/master/tools/qmake-migration-kit">Sondy qmig ↗</a>
+            </div>
+          </div>
+          <div class="dm-project-actions">
+            <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Cpp_CMake_template" aria-label="Repozytorium GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12L18.3431 17.6569L16.9289 16.2426L21.1716 12L16.9289 7.75736L18.3431 6.34315L24 12ZM2.82843 12L7.07107 16.2426L5.65685 17.6569L0 12L5.65685 6.34315L7.07107 7.75736L2.82843 12ZM9.78845 21H7.66009L14.2116 3H16.3399L9.78845 21Z" /></svg>
+            </a>
+          </div>
+        </div>
+        <a class="dm-project-preview" style="height: auto; gap: 14px;" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Cpp_CMake_template/blob/master/docs/qmake-cmake-guide.pl.md">
+          <div class="dm-preview-top"><span>C++20 · CMAKE PRESETS · QT 5 → QT 6</span><span class="dm-preview-badge">SZABLON I ZESTAW MIGRACJI</span></div>
+          <pre class="dm-preview-code"><code><span class="hl-green">cmake</span> --workflow --preset linux-gcc-x64-debug-tests
+<span class="hl-green">python3</span> qmig.py init --source-root ../legacy
+<span class="hl-green">python3</span> qmig.py run -p qt5-release
+<span class="hl-green">python3</span> qmig.py status</code></pre>
+        </a>
       </div>
     </div>
 
