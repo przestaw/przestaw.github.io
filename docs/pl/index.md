@@ -207,6 +207,9 @@ auto pred = clf.<span class="hl-green">calculateMostProbableClass</span>(rec);</
             <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2210.06865v1" aria-label="Publikacja arXiv">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z" /></svg>
             </a>
+            <a class="dm-icon-btn" href="/blog/optical-map-assembly/" aria-label="Wpis na blogu (EN)">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+            </a>
           </div>
         </div>
         <a class="dm-project-preview" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2210.06865v1">
