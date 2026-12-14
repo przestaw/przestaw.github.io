@@ -12,6 +12,7 @@ hide: [navigation, toc]
         </div>
         <ul class="dm-nav-list">
           <li><a class="dm-nav-link active" href="#home"><span class="dm-nav-indicator"></span><span>Home</span></a></li>
+          <li><a class="dm-nav-link" href="blog/"><span class="dm-nav-indicator"></span><span>Blog</span></a></li>
           <li><a class="dm-nav-link" href="#projects"><span class="dm-nav-indicator"></span><span>Projects</span></a></li>
           <li><a class="dm-nav-link" href="boost-python/"><span class="dm-nav-indicator"></span><span>Boost.Python</span></a></li>
           <li><a class="dm-nav-link" href="workctl/"><span class="dm-nav-indicator"></span><span>workctl</span></a></li>
@@ -106,6 +107,17 @@ hide: [navigation, toc]
         <div class="dm-glitch-vignette"></div>
       </div>
     </div>
+  </section>
+
+  <section class="dm-section dm-blog-strip-section" aria-label="Blog">
+    <a class="dm-blog-strip" href="blog/">
+      <img class="dm-blog-strip__thumb" src="blog/img/robust-training-thumb.jpg" width="720" height="357" loading="lazy" alt="">
+      <span class="dm-blog-strip__text">
+        <span class="dm-blog-strip__label">Blog</span>
+        <span class="dm-blog-strip__title">Engineering notes and LinkedIn posts</span>
+      </span>
+      <span class="dm-blog-strip__cta">Read the blog &rarr;</span>
+    </a>
   </section>
 
   <section class="dm-section" id="projects">
