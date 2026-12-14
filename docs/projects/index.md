@@ -38,6 +38,7 @@ C++17 library, CLI application, and Python extension module for *de novo* assemb
 
 - **Paper (arXiv):** P. Stawczyk, R. Nowak, *"Fast genomic optical map assembly algorithm using binary representation"*, [arXiv:2210.06865v1](https://arxiv.org/abs/2210.06865v1)
 - **Code (GitHub):** [przestaw/BGM_assembler](https://github.com/przestaw/BGM_assembler)
+- **Blog post:** [Assembling genome maps with XOR instead of dynamic programming](../blog/posts/2022-11-10-optical-map-assembly.md)
 - **Companion Repo & Datasets (SourceForge):** [binary-genome-maps](https://sourceforge.net/p/binary-genome-maps/code/ci/master/tree/)
 - **Technologies:** C++17, Boost, Boost.Python, CMake, Python 3
 

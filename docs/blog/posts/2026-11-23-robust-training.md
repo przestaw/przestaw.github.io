@@ -38,5 +38,5 @@ When evaluating a model, do you test how easily its predictions change under sma
 - Robust decision trees & random forests (scikit-learn): [przestaw/scikit-learn-robustDT](https://github.com/przestaw/scikit-learn-robustDT)
 - Robust gradient-boosted trees (XGBoost): [przestaw/xgboost-robust](https://github.com/przestaw/xgboost-robust)
 
-[All posts](../index.md){ .blog-link } [Next post →](2026-12-07-ai-agent-keys.md){ .blog-link }
+[← Previous post](2022-11-10-optical-map-assembly.md){ .blog-link } [All posts](../index.md){ .blog-link } [Next post →](2026-12-07-ai-agent-keys.md){ .blog-link }
 { .blog-links .blog-pager }
