@@ -33,7 +33,7 @@ hide: [navigation, toc]
     <div class="dm-hero-row">
       <h1 class="dm-hero-title">Senior C++ / Python <br /> Engineer</h1>
       <p class="dm-hero-desc">
-        Designing and building <span class="shiny-sec">performance-critical C++ and Python systems</span> for trading, industrial telemetry and 3D engineering software, and sharing what I learn through open-source code, tutorials and a blog.
+        Designing and building <span class="shiny-sec">low-latency, distributed, and embedded systems</span>, and publishing open-source tools and engineering tutorials.
       </p>
     </div>
 
@@ -61,10 +61,9 @@ hide: [navigation, toc]
             </button>
             <div class="dm-skill-body">
               <ul>
-                <li>Capital-markets systems: OMS, MBO, FIX connectivity with sequence-reset and replay recovery, UDP-multicast WATS/XDP feeds</li>
-                <li>Custom time-series storage engines, PostgreSQL and Cassandra</li>
-                <li>Hot-path optimization, CPU pinning, NUMA placement and Linux profiling</li>
-                <li>Proving that faster is still correct: end-to-end regression scenarios and migration checks</li>
+                <li>Order management, FIX session recovery and multicast market data feeds</li>
+                <li>Custom time-series storage engines, PostgreSQL, and Cassandra</li>
+                <li>Hot-path optimization, CPU pinning, NUMA placement, and Linux profiling</li>
               </ul>
             </div>
           </li>
@@ -73,14 +72,14 @@ hide: [navigation, toc]
               <span class="dm-skill-icon">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05"/><path d="M12 22.08V12"/></svg>
               </span>
-              <span>3D Engineering Visualization &amp; Qt</span>
+              <span>3D Engineering</span>
               <svg class="dm-skill-chevron" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"/></svg>
             </button>
             <div class="dm-skill-body">
               <ul>
-                <li>Native C++ visualization libraries for engineering analysis (OpenGL, Vulkan, VTK, Qt/QML)</li>
-                <li>Moving Fortran computations to C++ while keeping results bit-identical</li>
-                <li>Parallelising single-core compute stages; one engine exposed through C, Fortran and Python APIs</li>
+                <li>Engineering software for visualizing stress and flow</li>
+                <li>Software projects for medical applications</li>
+                <li>3D numerical computations: porting Fortran routines to C++ with bit-identical results</li>
               </ul>
             </div>
           </li>
@@ -89,30 +88,14 @@ hide: [navigation, toc]
               <span class="dm-skill-icon">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
               </span>
-              <span>Embedded, Industrial IoT &amp; Simulation</span>
+              <span>Embedded, IoT &amp; Simulation</span>
               <svg class="dm-skill-chevron" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"/></svg>
             </button>
             <div class="dm-skill-body">
               <ul>
-                <li>RTOS drivers (TI-RTOS), low-power timers and IEEE 802.15.4 / ISA 100.11a radio stacks</li>
-                <li>SCADA &amp; telemetry communication (MQTT, Modbus, Protobuf)</li>
-                <li>Yocto images and QEMU environments for bring-up and testing without the hardware rig</li>
-              </ul>
-            </div>
-          </li>
-          <li class="dm-skill-card" data-skill-item>
-            <button type="button" class="dm-skill-header" data-skill-toggle>
-              <span class="dm-skill-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
-              </span>
-              <span>AI-Assisted Engineering</span>
-              <svg class="dm-skill-chevron" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"/></svg>
-            </button>
-            <div class="dm-skill-body">
-              <ul>
-                <li>workctl: open-source CLI and MCP server that gives coding agents controlled access, with writes off by default</li>
-                <li>An agent-maintained knowledge graph of the project, checked after every merge</li>
-                <li>Bounded agent tasks with written acceptance criteria and human review before anything lands</li>
+                <li>RTOS drivers (TI-RTOS), low-power clock domains, and IEEE 802.15.4 / ISA 100.11a radio stacks</li>
+                <li>Industrial telemetry and SCADA messaging</li>
+                <li>Embedded Linux testing with Yocto and QEMU</li>
               </ul>
             </div>
           </li>
@@ -121,15 +104,14 @@ hide: [navigation, toc]
               <span class="dm-skill-icon">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18"/><path d="m8 7 4-4 4 4"/><path d="m8 17 4 4 4-4"/></svg>
               </span>
-              <span>C++ / Python Integration &amp; Leadership</span>
+              <span>C++ / Python Integration &amp; Tools</span>
               <svg class="dm-skill-chevron" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"/></svg>
             </button>
             <div class="dm-skill-body">
               <ul>
                 <li>Exposing native C++ engines to Python (pybind11, Boost.Python)</li>
-                <li>Tech lead: architecture, design and code reviews, mentoring engineers</li>
-                <li>Layered API architecture, strict TDD (GoogleTest, Boost.Test) and CI/CD</li>
-                <li>Teaching and guides: university teaching assistant, Boost.Python tutorial, qmake → CMake / Qt 6 migration guide</li>
+                <li>Authoring practical programming courses and technical guides</li>
+                <li>Tools for coding agents: workctl, with read-only access by default</li>
               </ul>
             </div>
           </li>
