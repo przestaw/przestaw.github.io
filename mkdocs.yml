@@ -1,7 +1,7 @@
 # Site metadata & build directories (read by Zensical via MkDocs compatibility).
 site_name: Przemysław Stawczyk
 site_url: https://przestaw.github.io/
-site_description: Senior C++ / Python Engineer — low-latency, distributed & embedded systems, tutorials, and open-source projects.
+site_description: Senior C++ / Python Engineer — performance-critical systems for trading, industrial telemetry and 3D engineering software; tutorials, blog and open-source projects.
 docs_dir: docs
 site_dir: site
 
