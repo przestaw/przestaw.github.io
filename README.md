@@ -18,10 +18,13 @@ Personal portfolio, project directory, and engineering tutorials for **Przemysł
    ├─ index.md                    # English home page
    ├─ projects/index.md           # English project & publication directory
    ├─ boost-python/               # Git submodule: przestaw/Boost-Python_tutorial
+   ├─ blog/                       # Blog (EN): index.md, posts/, img/; native Zensical blog plugin
    ├─ pl/
    │  ├─ index.md                 # Polish home page
    │  ├─ projekty/index.md        # Polish project & publication directory
+   │  ├─ blog/index.md            # Polish note: the blog is in English, link to /blog/
    │  └─ boost-python/index.md    # Polish Boost.Python tutorial (includes README.pl.md)
+   ├─ stylesheets/blog.css        # Blog cards, link rows, figures and home-page blog strip
    └─ javascripts/portfolio-config.js # Consumer-owned portfolio navigation data
 ```
 

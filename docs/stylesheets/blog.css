@@ -1,0 +1,261 @@
+/* Blog: post cards and link row, matching the portfolio cards (dm-project-preview). */
+
+/* The list page has no headings to index, so give the cards the full width. */
+body:has(.md-post--excerpt) .md-sidebar--secondary {
+  display: none;
+}
+
+.md-content__inner:has(.md-post--excerpt) > header {
+  margin-bottom: 1.75rem;
+}
+
+.md-post--excerpt {
+  /* Text stops at 72ch; a wider card would leave its right half empty. */
+  max-width: 760px;
+  background: linear-gradient(180deg, #181818 0%, #121212 100%);
+  border: 1px solid var(--white-icon-tr);
+  border-radius: 18px;
+  margin: 0 0 28px;
+  padding: 22px 26px 20px;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.md-post--excerpt:hover,
+.md-post--excerpt:focus-within {
+  border-color: color-mix(in srgb, var(--sec) 45%, transparent);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.55);
+  transform: translateY(-4px);
+}
+
+.md-post--excerpt .md-post__header {
+  margin-bottom: 8px;
+}
+
+.md-post--excerpt .md-meta__list {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 12px;
+}
+
+.md-post--excerpt .md-meta {
+  color: var(--white-icon);
+}
+
+.md-post--excerpt .md-post__content h2 {
+  color: var(--white);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 10px;
+}
+
+.md-post--excerpt .md-post__content h2 a {
+  color: var(--white);
+}
+
+.md-post--excerpt .md-post__content h2 a:hover {
+  color: var(--sec);
+}
+
+.md-post--excerpt .md-post__content > p,
+.md-post--excerpt .md-post__content > ul {
+  max-width: 72ch;
+}
+
+.md-post--excerpt .md-post__content h3 {
+  font-size: 16px;
+  margin: 1.4em 0 0.4em;
+}
+
+.md-post--excerpt .md-post__content > p img {
+  border: 1px solid var(--white-icon-tr);
+  border-radius: 12px;
+  display: block;
+  height: auto;
+  max-width: min(100%, 420px);
+}
+
+/* Link row at the end of a post: LinkedIn, paper, repositories. */
+.md-typeset .md-post__content > p.blog-links,
+.md-typeset p.blog-links {
+  max-width: none;
+  align-items: center;
+  border-top: 1px solid var(--white-icon-tr);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0 0;
+  padding-top: 16px;
+}
+
+.md-typeset a.blog-link {
+  background-color: var(--component-bg);
+  border: 1px solid var(--white-icon);
+  border-radius: 7px;
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 9px 16px;
+  text-decoration: none;
+  transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.md-typeset a.blog-link:hover,
+.md-typeset a.blog-link:focus-visible {
+  background-color: var(--white-icon-tr);
+  border-color: var(--sec);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .md-post--excerpt {
+    padding: 16px;
+  }
+}
+
+
+/* Figure with two plots: one title above each plot. */
+.md-typeset figure.blog-figure {
+  margin: 1.25rem 0;
+  max-width: 760px;
+}
+
+.blog-figure img {
+  border: 1px solid var(--white-icon-tr);
+  border-radius: 12px;
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.blog-figure figcaption {
+  color: var(--white-icon);
+  display: grid;
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 12px;
+  gap: 8px;
+  font-style: normal;
+  grid-template-columns: 51% 49%;
+  margin: 0 0 8px;
+  max-width: none;
+  padding-left: 2%;
+  text-align: left;
+}
+
+/* The theme's own "Continue reading" nav is replaced by the first button of the link row. */
+.md-post--excerpt .md-post__action {
+  display: none;
+}
+
+.md-typeset a.blog-link--open {
+  display: none;
+}
+
+.md-post--excerpt a.blog-link--open {
+  background-color: color-mix(in srgb, var(--sec) 16%, transparent);
+  border-color: var(--sec);
+  color: var(--sec);
+  display: inline-block;
+}
+
+.md-post--excerpt a.blog-link--open:hover,
+.md-post--excerpt a.blog-link--open:focus-visible {
+  background-color: var(--sec);
+  color: #101010;
+}
+
+/* The theme gives every h2 a top border; section headings already sit under the section's own
+   border, which drew two lines. */
+.md-typeset h2.dm-kicker {
+  border-top: 0;
+  padding-top: 0;
+}
+
+/* Home page: flat, wide link to the blog between the sections. */
+.dm-blog-strip-section {
+  padding: 28px 0;
+}
+
+.md-typeset a.dm-blog-strip {
+  align-items: center;
+  background: linear-gradient(180deg, #181818 0%, #121212 100%);
+  border: 1px solid var(--white-icon-tr);
+  border-radius: 18px;
+  color: var(--white);
+  display: flex;
+  gap: 24px;
+  overflow: hidden;
+  padding-right: 24px;
+  text-decoration: none;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.md-typeset a.dm-blog-strip:hover,
+.md-typeset a.dm-blog-strip:focus-visible {
+  border-color: color-mix(in srgb, var(--sec) 45%, transparent);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.55);
+  transform: translateY(-2px);
+}
+
+.dm-blog-strip__thumb {
+  align-self: stretch;
+  display: block;
+  flex: 0 0 180px;
+  height: 96px;
+  object-fit: cover;
+  width: 180px;
+}
+
+.dm-blog-strip__text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.dm-blog-strip__label {
+  color: var(--white-icon);
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 12px;
+}
+
+.dm-blog-strip__title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.dm-blog-strip__cta {
+  color: var(--sec);
+  flex: 0 0 auto;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .dm-blog-strip__thumb {
+    flex-basis: 96px;
+    width: 96px;
+  }
+
+  .dm-blog-strip__cta {
+    display: none;
+  }
+}
+
+/* On the list page figures are previews: half the size of the figure inside the post. */
+.md-post--excerpt .md-typeset figure.blog-figure,
+.md-post--excerpt figure.blog-figure {
+  max-width: 380px;
+}
+
+/* Mobile bottom bar scrolls sideways; fade the right edge so the hidden items are hinted. */
+@media screen and (max-width: 859px) {
+  .md-typeset .dm-nav-list,
+  .dm-nav-list {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+    padding-right: 48px;
+  }
+}
