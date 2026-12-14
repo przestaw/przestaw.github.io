@@ -18,10 +18,13 @@ Strona osobista, katalog projektów open-source oraz tutoriale techniczne **Prze
    ├─ index.md                    # Strona główna (EN)
    ├─ projects/index.md           # Katalog projektów i publikacji (EN)
    ├─ boost-python/               # Submoduł Git: przestaw/Boost-Python_tutorial
+   ├─ blog/                       # Blog (EN): index.md, posts/, img/; natywna wtyczka blog Zensical
    ├─ pl/
    │  ├─ index.md                 # Strona główna (PL)
    │  ├─ projekty/index.md        # Katalog projektów i publikacji (PL)
+   │  ├─ blog/index.md            # Polska strona: blog jest po angielsku, link do /blog/
    │  └─ boost-python/index.md    # Polski tutorial Boost.Python (osadza README.pl.md)
+   ├─ stylesheets/blog.css        # Karty bloga, rzędy linków, figury i pasek bloga na stronie głównej
    └─ javascripts/portfolio-config.js # Dane nawigacji portfolio należące do strony
 ```
 
