@@ -4,13 +4,13 @@ Katalog publicznych repozytoriów, narzędzi inżynierskich oraz prac badawczo-r
 
 ## Wybrane repozytoria
 
-### Boost.Python Tutorial (submoduł)
+### Yocto dla programisty C++ (submoduł)
 
-Praktyczny przewodnik pokazujący, jak udostępniać funkcje i klasy C++ w Pythonie za pomocą `Boost.Python`. Obejmuje konstruktory, metody, właściwości, dziedziczenie, funkcje wirtualne, polityki zarządzania pamięcią (`CallPolicy`, smart pointery), operatory i budowanie w CMake/SCons. Repozytorium jest podpięte do tej strony jako submoduł Git (`docs/boost-python`).
+Kurs praktyczny dla programistów C++, którzy nie pracowali jeszcze z Yocto. Budujesz terminal notowań we własnej warstwie `meta-przestaw`: odbiornik w C++20 z unitem systemd, ekran w Pythonie i dwa obrazy (źródło UDP albo HTTPS) dla `qemux86-64` i `qemuarm64`. Kurs używa Yocto Project 6.0 Wrynose (LTS) z kas, a dla porównania pakuje te same źródła w Buildroocie. Repozytorium jest podpięte do tej strony jako submoduł Git (`docs/yocto`).
 
-- **Kod (osobne repo):** [przestaw/Boost-Python_tutorial](https://github.com/przestaw/Boost-Python_tutorial)
-- **Technologie:** C++, Python, Boost.Python, CMake
-- **Czytaj na stronie:** [Boost.Python Tutorial](../boost-python/)
+- **Kod (osobne repo):** [przestaw/yocto-tutorial](https://github.com/przestaw/yocto-tutorial)
+- **Technologie:** Yocto Project, BitBake, kas, C++20, CMake, systemd, Python, QEMU, Buildroot
+- **Czytaj na stronie:** [Yocto dla programisty C++](../yocto/)
 
 ### workctl — Zunifikowany CLI i serwer MCP dla agentów AI
 
@@ -29,6 +29,21 @@ Szablonowa biblioteka C++20 (`header-only`) implementująca gaussowski naiwny kl
 - **Technologie:** C++20, OpenCL, Boost.Compute, Boost.Test, CMake
 
 ---
+
+### Przestaw QuizApp
+
+Prototyp aplikacji quizowej na Androida w React Native i Expo. Kursy, quizy i teoria pochodzą z lokalnej bazy SQLite, którą generuje skrypt w Pythonie. Repozytorium zawiera wyłącznie dane testowe.
+
+- **Kod:** [przestaw/przestaw-quizapp](https://github.com/przestaw/przestaw-quizapp)
+- **Technologie:** TypeScript, React Native, Expo, SQLite, Python, Android
+
+### Boost.Python Tutorial (submoduł)
+
+Praktyczny przewodnik pokazujący, jak udostępniać funkcje i klasy C++ w Pythonie za pomocą `Boost.Python`. Obejmuje konstruktory, metody, właściwości, dziedziczenie, funkcje wirtualne, polityki zarządzania pamięcią (`CallPolicy`, smart pointery), operatory i budowanie w CMake/SCons. Repozytorium jest podpięte do tej strony jako submoduł Git (`docs/boost-python`).
+
+- **Kod (osobne repo):** [przestaw/Boost-Python_tutorial](https://github.com/przestaw/Boost-Python_tutorial)
+- **Technologie:** C++, Python, Boost.Python, CMake
+- **Czytaj na stronie:** [Boost.Python Tutorial](../boost-python/)
 
 ## Praca inżynierska i publikacja naukowa
 

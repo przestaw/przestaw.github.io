@@ -14,6 +14,7 @@ hide: [navigation, toc]
           <li><a class="dm-nav-link active" href="#home"><span class="dm-nav-indicator"></span><span>Start</span></a></li>
           <li><a class="dm-nav-link" href="blog/"><span class="dm-nav-indicator"></span><span>Blog</span></a></li>
           <li><a class="dm-nav-link" href="#projects"><span class="dm-nav-indicator"></span><span>Projekty</span></a></li>
+          <li><a class="dm-nav-link" href="yocto/"><span class="dm-nav-indicator"></span><span>Yocto</span></a></li>
           <li><a class="dm-nav-link" href="boost-python/"><span class="dm-nav-indicator"></span><span>Boost.Python</span></a></li>
           <li><a class="dm-nav-link" href="workctl/"><span class="dm-nav-indicator"></span><span>workctl</span></a></li>
           <li><a class="dm-nav-link" href="#contact"><span class="dm-nav-indicator"></span><span>Kontakt</span></a></li>
@@ -144,25 +145,24 @@ hide: [navigation, toc]
       <div class="dm-project-item">
         <div class="dm-project-meta">
           <div class="dm-project-info">
-            <h4>Boost.Python Tutorial</h4>
-            <span>Praktyczny przewodnik i submoduł Git o bindowaniu klas, dziedziczenia i smart pointerów C++ w Pythonie</span>
+            <h4>Yocto dla programisty C++</h4>
+            <span>Kurs praktyczny: terminal notowań w C++20 we własnej warstwie, dwa obrazy na x86-64 i ARM64 w QEMU, porównanie z Buildrootem</span>
           </div>
           <div class="dm-project-actions">
-            <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Boost-Python_tutorial" aria-label="Kod na GitHubie">
+            <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/yocto-tutorial" aria-label="Kod na GitHubie">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12L18.3431 17.6569L16.9289 16.2426L21.1716 12L16.9289 7.75736L18.3431 6.34315L24 12ZM2.82843 12L7.07107 16.2426L5.65685 17.6569L0 12L5.65685 6.34315L7.07107 7.75736L2.82843 12ZM9.78845 21H7.66009L14.2116 3H16.3399L9.78845 21Z" /></svg>
             </a>
-            <a class="dm-icon-btn" href="boost-python/" aria-label="Otwórz tutorial">
+            <a class="dm-icon-btn" href="yocto/" aria-label="Otwórz tutorial">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z" /></svg>
             </a>
           </div>
         </div>
-        <a class="dm-project-preview" href="boost-python/">
-          <div class="dm-preview-top"><span>C++ / PYTHON · SUBMODUŁ</span><span class="dm-preview-badge">TUTORIAL &amp; KOD</span></div>
-          <pre class="dm-preview-code"><code>BOOST_PYTHON_MODULE(example) {
-    <span class="hl-green">def</span>("square", square);
-    <span class="hl-green">class_</span>&lt;World&gt;("World")
-        .def("greet", &amp;World::greet);
-}</code></pre>
+        <a class="dm-project-preview" href="yocto/">
+          <div class="dm-preview-top"><span>YOCTO 6.0 LTS · C++20 · QEMU</span><span class="dm-preview-badge">TUTORIAL &amp; CODE</span></div>
+          <pre class="dm-preview-code"><code><span class="hl-green">kas build</span> kas.yml:kas/trading-screen.yml
+<span class="hl-green">runqemu</span> qemux86-64 trading-screen-image nographic slirp
+# ta sama warstwa, druga architektura
+<span class="hl-green">kas build</span> kas-qemuarm64.yml:kas/trading-screen.yml</code></pre>
         </a>
       </div>
 
@@ -234,6 +234,51 @@ auto pred = clf.<span class="hl-green">calculateMostProbableClass</span>(rec);</
   -i e.coli-BspQI.binmaps -o consensus \
   --margin_quant <span class="hl-green">10</span> --margin_part <span class="hl-green">0.65</span> \
   --thresh <span class="hl-green">0.15</span> -f <span class="hl-green">4</span> -t <span class="hl-green">4</span></code></pre>
+        </a>
+      </div>
+
+      <div class="dm-project-item">
+        <div class="dm-project-meta">
+          <div class="dm-project-info">
+            <h4>Przestaw QuizApp</h4>
+            <span>Prototyp aplikacji quizowej na Androida: kursy, quizy i teoria z lokalnej bazy SQLite, zbudowany w React Native i Expo</span>
+          </div>
+          <div class="dm-project-actions">
+            <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/przestaw-quizapp" aria-label="Kod na GitHubie">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12L18.3431 17.6569L16.9289 16.2426L21.1716 12L16.9289 7.75736L18.3431 6.34315L24 12ZM2.82843 12L7.07107 16.2426L5.65685 17.6569L0 12L5.65685 6.34315L7.07107 7.75736L2.82843 12ZM9.78845 21H7.66009L14.2116 3H16.3399L9.78845 21Z" /></svg>
+            </a>
+          </div>
+        </div>
+        <a class="dm-project-preview" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/przestaw-quizapp">
+          <div class="dm-preview-top"><span>REACT NATIVE · EXPO · SQLITE</span><span class="dm-preview-badge">ANDROID · POC</span></div>
+          <pre class="dm-preview-code"><code><span class="hl-green">npm</span> install --legacy-peer-deps
+<span class="hl-green">npm</span> run db:seed   # assets/db/content.db
+<span class="hl-green">npm</span> start</code></pre>
+        </a>
+      </div>
+
+      <div class="dm-project-item">
+        <div class="dm-project-meta">
+          <div class="dm-project-info">
+            <h4>Boost.Python Tutorial</h4>
+            <span>Praktyczny przewodnik i submoduł Git o bindowaniu klas, dziedziczenia i smart pointerów C++ w Pythonie</span>
+          </div>
+          <div class="dm-project-actions">
+            <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/Boost-Python_tutorial" aria-label="Kod na GitHubie">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12L18.3431 17.6569L16.9289 16.2426L21.1716 12L16.9289 7.75736L18.3431 6.34315L24 12ZM2.82843 12L7.07107 16.2426L5.65685 17.6569L0 12L5.65685 6.34315L7.07107 7.75736L2.82843 12ZM9.78845 21H7.66009L14.2116 3H16.3399L9.78845 21Z" /></svg>
+            </a>
+            <a class="dm-icon-btn" href="boost-python/" aria-label="Otwórz tutorial">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z" /></svg>
+            </a>
+          </div>
+        </div>
+        <a class="dm-project-preview" href="boost-python/">
+          <div class="dm-preview-top"><span>C++ / PYTHON · SUBMODUŁ</span><span class="dm-preview-badge">TUTORIAL &amp; KOD</span></div>
+          <pre class="dm-preview-code"><code>BOOST_PYTHON_MODULE(example) {
+    <span class="hl-green">def</span>("square", square);
+    <span class="hl-green">class_</span>&lt;World&gt;("World")
+        .def("greet", &amp;World::greet);
+}</code></pre>
         </a>
       </div>
     </div>
