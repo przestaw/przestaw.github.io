@@ -12,6 +12,11 @@ exclude_docs: |
   _config.yml
   TODO.md
   boost-python/README.pl.md
+  yocto/README.pl.md
+  yocto/meta-przestaw/**
+  yocto/buildroot-external/**
+  yocto/kas*.yml
+  yocto/kas/**
 
 # Theme & color palette.
 theme:
@@ -49,12 +54,14 @@ nav:
       - Home: index.md
       - Blog: blog/index.md
       - Projects: projects/index.md
+      - Yocto: yocto/README.md
       - Boost.Python: boost-python/README.md
       - workctl: workctl/index.md
   - PL:
       - Start: pl/index.md
       - Blog: pl/blog/index.md
       - Projekty: pl/projekty/index.md
+      - Yocto: pl/yocto/index.md
       - Boost.Python: pl/boost-python/index.md
       - workctl: pl/workctl/index.md
 
