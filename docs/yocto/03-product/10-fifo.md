@@ -1,0 +1,1 @@
+../../../content/yocto/docs/yocto/03-product/10-fifo.md

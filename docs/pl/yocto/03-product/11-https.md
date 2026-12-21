@@ -1,0 +1,1 @@
+../../../../content/yocto/docs/pl/yocto/03-product/11-https.md

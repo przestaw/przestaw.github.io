@@ -1,0 +1,1 @@
+../../../../content/yocto/docs/pl/yocto/01-foundations/01-host.md

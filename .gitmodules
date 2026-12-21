@@ -13,6 +13,6 @@
 	url = https://github.com/przestaw/cli-tools-MCP.git
 	branch = main
 [submodule "docs/yocto"]
-	path = docs/yocto
+	path = content/yocto
 	url = https://github.com/przestaw/yocto-tutorial.git
-	branch = main
+	branch = master

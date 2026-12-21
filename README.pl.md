@@ -35,6 +35,7 @@ Strona osobista, katalog projektów open-source oraz tutoriale techniczne **Prze
 
 | Ścieżka | Repozytorium | Przeznaczenie |
 | ------- | ------------ | ------------- |
+| `content/yocto` | [`przestaw/yocto-tutorial`](https://github.com/przestaw/yocto-tutorial) | Kurs, kod i diagramy. Strony w `docs/yocto/` i `docs/pl/yocto/` to dowiązania do plików Markdown na gałęzi `master` kursu. Po publikacji zmian zaktualizuj przypięcie submodułu. |
 | `docs/boost-python` | [`przestaw/Boost-Python_tutorial`](https://github.com/przestaw/Boost-Python_tutorial) | Angielski (`README.md`) i polski (`README.pl.md`) przewodnik `Boost.Python` |
 | `theme/zensical_przestaw` | [`przestaw/zensical_przestaw`](https://github.com/przestaw/zensical_przestaw) | Współdzielona warstwa ciemnego motywu i opcjonalne portfolio (`theme.custom_dir`) |
 | `content/workctl` | [`przestaw/cli-tools-MCP`](https://github.com/przestaw/cli-tools-MCP) | `README.md` i `README.pl.md` pod `/workctl/` i `/pl/workctl/`; kod źródłowy pozostaje poza `docs/` |

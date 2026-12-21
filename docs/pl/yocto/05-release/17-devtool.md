@@ -1,0 +1,1 @@
+../../../../content/yocto/docs/pl/yocto/05-release/17-devtool.md

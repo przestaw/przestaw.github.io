@@ -1,0 +1,1 @@
+../../../../content/yocto/docs/pl/yocto/04-system/15-kernel.md

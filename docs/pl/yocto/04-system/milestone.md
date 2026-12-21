@@ -1,0 +1,1 @@
+../../../../content/yocto/docs/pl/yocto/04-system/milestone.md

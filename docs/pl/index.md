@@ -14,7 +14,7 @@ hide: [navigation, toc]
           <li><a class="dm-nav-link active" href="#home"><span class="dm-nav-indicator"></span><span>Start</span></a></li>
           <li><a class="dm-nav-link" href="blog/"><span class="dm-nav-indicator"></span><span>Blog</span></a></li>
           <li><a class="dm-nav-link" href="#projects"><span class="dm-nav-indicator"></span><span>Projekty</span></a></li>
-          <li><a class="dm-nav-link" href="yocto/"><span class="dm-nav-indicator"></span><span>Yocto</span></a></li>
+          <li><a class="dm-nav-link" href="yocto/"><span class="dm-nav-indicator"></span><span>Kurs Yocto</span></a></li>
           <li><a class="dm-nav-link" href="boost-python/"><span class="dm-nav-indicator"></span><span>Boost.Python</span></a></li>
           <li><a class="dm-nav-link" href="workctl/"><span class="dm-nav-indicator"></span><span>workctl</span></a></li>
           <li><a class="dm-nav-link" href="#contact"><span class="dm-nav-indicator"></span><span>Kontakt</span></a></li>
@@ -146,7 +146,7 @@ hide: [navigation, toc]
         <div class="dm-project-meta">
           <div class="dm-project-info">
             <h4>Yocto dla programisty C++</h4>
-            <span>Kurs praktyczny: terminal notowań w C++20 we własnej warstwie, dwa obrazy na x86-64 i ARM64 w QEMU, porównanie z Buildrootem</span>
+            <span>Pięć modułów i pięć laboratoriów. Zbudujesz terminal notowań w C++20 na x86-64 i ARM64 w QEMU, a potem uruchomisz te same aplikacje w Buildroocie.</span>
           </div>
           <div class="dm-project-actions">
             <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/yocto-tutorial" aria-label="Kod na GitHubie">

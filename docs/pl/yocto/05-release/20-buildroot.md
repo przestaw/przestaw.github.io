@@ -1,0 +1,1 @@
+../../../../content/yocto/docs/pl/yocto/05-release/20-buildroot.md

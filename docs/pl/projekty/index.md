@@ -6,7 +6,7 @@ Katalog publicznych repozytoriów, narzędzi inżynierskich oraz prac badawczo-r
 
 ### Yocto dla programisty C++ (submoduł)
 
-Kurs praktyczny dla programistów C++, którzy nie pracowali jeszcze z Yocto. Budujesz terminal notowań we własnej warstwie `meta-przestaw`: odbiornik w C++20 z unitem systemd, ekran w Pythonie i dwa obrazy (źródło UDP albo HTTPS) dla `qemux86-64` i `qemuarm64`. Kurs używa Yocto Project 6.0 Wrynose (LTS) z kas, a dla porównania pakuje te same źródła w Buildroocie. Repozytorium jest podpięte do tej strony jako submoduł Git (`docs/yocto`).
+Kurs praktyczny dla programistów C++, którzy nie pracowali jeszcze z Yocto. Budujesz terminal notowań we własnej warstwie `meta-przestaw`: odbiornik w C++20 z unitem systemd, ekran w Pythonie i dwa obrazy (źródło UDP albo HTTPS) dla `qemux86-64` i `qemuarm64`. Kurs używa Yocto Project 6.0 Wrynose (LTS) z kas, a dla porównania pakuje te same źródła w Buildroocie. Przykłady pochodzą z submodułu `content/yocto`.
 
 - **Kod (osobne repo):** [przestaw/yocto-tutorial](https://github.com/przestaw/yocto-tutorial)
 - **Technologie:** Yocto Project, BitBake, kas, C++20, CMake, systemd, Python, QEMU, Buildroot

@@ -14,7 +14,7 @@ hide: [navigation, toc]
           <li><a class="dm-nav-link active" href="#home"><span class="dm-nav-indicator"></span><span>Home</span></a></li>
           <li><a class="dm-nav-link" href="blog/"><span class="dm-nav-indicator"></span><span>Blog</span></a></li>
           <li><a class="dm-nav-link" href="#projects"><span class="dm-nav-indicator"></span><span>Projects</span></a></li>
-          <li><a class="dm-nav-link" href="yocto/"><span class="dm-nav-indicator"></span><span>Yocto</span></a></li>
+          <li><a class="dm-nav-link" href="yocto/"><span class="dm-nav-indicator"></span><span>Yocto course</span></a></li>
           <li><a class="dm-nav-link" href="boost-python/"><span class="dm-nav-indicator"></span><span>Boost.Python</span></a></li>
           <li><a class="dm-nav-link" href="workctl/"><span class="dm-nav-indicator"></span><span>workctl</span></a></li>
           <li><a class="dm-nav-link" href="#contact"><span class="dm-nav-indicator"></span><span>Contact</span></a></li>
@@ -146,7 +146,7 @@ hide: [navigation, toc]
         <div class="dm-project-meta">
           <div class="dm-project-info">
             <h4>Yocto for C++ developers</h4>
-            <span>Hands-on course: a C++20 quote terminal in your own layer, two images on x86-64 and ARM64 in QEMU, compared with Buildroot</span>
+            <span>Five modules and five labs. Build a C++20 quote terminal for x86-64 and ARM64 in QEMU, then run the same applications with Buildroot.</span>
           </div>
           <div class="dm-project-actions">
             <a class="dm-icon-btn" target="_blank" rel="noopener noreferrer" href="https://github.com/przestaw/yocto-tutorial" aria-label="GitHub repository">

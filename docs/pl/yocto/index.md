@@ -1,1 +1,1 @@
-{% include-markdown "../../yocto/README.pl.md" %}
+../../../content/yocto/docs/pl/yocto/index.md

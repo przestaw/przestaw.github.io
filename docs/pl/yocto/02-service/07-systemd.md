@@ -1,0 +1,1 @@
+../../../../content/yocto/docs/pl/yocto/02-service/07-systemd.md

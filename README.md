@@ -35,6 +35,7 @@ Personal portfolio, project directory, and engineering tutorials for **Przemysł
 
 | Path | Repository | Purpose |
 | ---- | ---------- | ------- |
+| `content/yocto` | [`przestaw/yocto-tutorial`](https://github.com/przestaw/yocto-tutorial) | Course, code and diagrams. The pages in `docs/yocto/` and `docs/pl/yocto/` link to Markdown on the tutorial's `master` branch. Update the submodule pin after publishing a revision. |
 | `docs/boost-python` | [`przestaw/Boost-Python_tutorial`](https://github.com/przestaw/Boost-Python_tutorial) | English (`README.md`) and Polish (`README.pl.md`) `Boost.Python` tutorial |
 | `theme/zensical_przestaw` | [`przestaw/zensical_przestaw`](https://github.com/przestaw/zensical_przestaw) | Reusable dark theme layer and opt-in portfolio surface (`theme.custom_dir`) |
 | `content/workctl` | [`przestaw/cli-tools-MCP`](https://github.com/przestaw/cli-tools-MCP) | `README.md` and `README.pl.md` at `/workctl/` and `/pl/workctl/`; source code stays outside `docs/` |

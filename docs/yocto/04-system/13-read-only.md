@@ -1,0 +1,1 @@
+../../../content/yocto/docs/yocto/04-system/13-read-only.md
