@@ -51,48 +51,48 @@ nav:
       - Projects: projects/index.md
       - Yocto:
           - Course map: yocto/index.md
-          - '1. Foundations':
-              - '1. Foundations': yocto/01-foundations/index.md
-              - '0. Where the quotes come from': yocto/01-foundations/00-quotes.md
-              - '1. Host requirements': yocto/01-foundations/01-host.md
-              - '2. Download cache and shared state cache': yocto/01-foundations/02-caches.md
-              - '3. First image: core-image-minimal and runqemu': yocto/01-foundations/03-first-image.md
+          - 'M1. Foundations':
+              - Lessons: yocto/01-foundations/index.md
+              - 'M1.01. Where the quotes come from': yocto/01-foundations/00-quotes.md
+              - 'M1.02. Host requirements': yocto/01-foundations/01-host.md
+              - 'M1.03. Download cache and shared state cache': yocto/01-foundations/02-caches.md
+              - 'M1.04. First image: core-image-minimal and runqemu': yocto/01-foundations/03-first-image.md
               - 'M1. Boot core-image-minimal in QEMU': yocto/01-foundations/milestone.md
-          - '2. Your layer and application':
-              - '2. Your layer and application': yocto/02-service/index.md
-              - '4. Your layer: create-layer and layer.conf': yocto/02-service/04-layer.md
-              - '5. A recipe for the C++ receiver': yocto/02-service/05-receiver.md
-              - '6. Licenses': yocto/02-service/06-licenses.md
-              - '7. systemd': yocto/02-service/07-systemd.md
-              - '8. Dependencies, PACKAGECONFIG, -dev and -dbg packages': yocto/02-service/08-packages.md
-              - '9. Services without root': yocto/02-service/09-users.md
+          - 'M2. Your layer and application':
+              - Lessons: yocto/02-service/index.md
+              - 'M2.01. Your layer: create-layer and layer.conf': yocto/02-service/04-layer.md
+              - 'M2.02. A recipe for the C++ receiver': yocto/02-service/05-receiver.md
+              - 'M2.03. Licenses': yocto/02-service/06-licenses.md
+              - 'M2.04. systemd': yocto/02-service/07-systemd.md
+              - 'M2.05. Dependencies, PACKAGECONFIG, -dev and -dbg packages': yocto/02-service/08-packages.md
+              - 'M2.06. Services without root': yocto/02-service/09-users.md
               - 'M2. Start udp-listener at boot': yocto/02-service/milestone.md
-          - '3. The product':
-              - '3. The product': yocto/03-product/index.md
-              - '10. Exercise: generator, FIFO, parser and screen': yocto/03-product/10-fifo.md
-              - '11. Exercise: HTTPS collector with libcurl': yocto/03-product/11-https.md
-              - '12. Exercise: two images and their kas files': yocto/03-product/12-images.md
+          - 'M3. The product':
+              - Lessons: yocto/03-product/index.md
+              - 'M3.01. Exercise: generator, FIFO, parser and screen': yocto/03-product/10-fifo.md
+              - 'M3.02. Exercise: HTTPS collector with libcurl': yocto/03-product/11-https.md
+              - 'M3.03. Exercise: two images and their kas files': yocto/03-product/12-images.md
               - 'M3. Display quotes from both feeds': yocto/03-product/milestone.md
-          - '4. System customization':
-              - '4. System customization': yocto/04-system/index.md
-              - '13. Option: read-only root file system': yocto/04-system/13-read-only.md
-              - '14. Changing a recipe from another layer: .bbappend': yocto/04-system/14-append.md
-              - '15. Kernel configuration fragment .cfg': yocto/04-system/15-kernel.md
-              - '16. Second architecture and the shared state cache': yocto/04-system/16-arm64.md
+          - 'M4. System customization':
+              - Lessons: yocto/04-system/index.md
+              - 'M4.01. Option: read-only root file system': yocto/04-system/13-read-only.md
+              - 'M4.02. Changing a recipe from another layer: .bbappend': yocto/04-system/14-append.md
+              - 'M4.03. Kernel configuration fragment .cfg': yocto/04-system/15-kernel.md
+              - 'M4.04. Second architecture and the shared state cache': yocto/04-system/16-arm64.md
               - 'M4. Run both images on ARM64': yocto/04-system/milestone.md
-          - '5. Workflow and release':
-              - '5. Workflow and release': yocto/05-release/index.md
-              - '17. devtool: edit, build and deploy': yocto/05-release/17-devtool.md
-              - '18. SDK for application developers': yocto/05-release/18-sdk.md
-              - '19. Manifests, license reports and SBOM': yocto/05-release/19-sbom.md
-              - '20. The same product in Buildroot': yocto/05-release/20-buildroot.md
-              - '21. Common errors': yocto/05-release/21-errors.md
-              - '22. Development and production configuration': yocto/05-release/22-production.md
-              - '23. Yocto vs Buildroot': yocto/05-release/23-comparison.md
-              - '24. Further reading': yocto/05-release/24-reading.md
+          - 'M5. Workflow and release':
+              - Lessons: yocto/05-release/index.md
+              - 'M5.01. devtool: edit, build and deploy': yocto/05-release/17-devtool.md
+              - 'M5.02. SDK for application developers': yocto/05-release/18-sdk.md
+              - 'M5.03. Manifests, license reports and SBOM': yocto/05-release/19-sbom.md
+              - 'M5.04. The same product in Buildroot': yocto/05-release/20-buildroot.md
+              - 'M5.05. Common errors': yocto/05-release/21-errors.md
+              - 'M5.06. Development and production configuration': yocto/05-release/22-production.md
+              - 'M5.07. Yocto vs Buildroot': yocto/05-release/23-comparison.md
+              - 'M5.08. Further reading': yocto/05-release/24-reading.md
               - 'M5. Check the release, SBOM and Buildroot port': yocto/05-release/milestone.md
-              - 'M5.1. Update udp-listener without rebuilding the image': yocto/05-release/25-updates.md
-              - 'M5.2. Test the boot with testimage and the parser with ptest': yocto/05-release/26-tests.md
+              - 'M5.09. Update udp-listener without rebuilding the image': yocto/05-release/25-updates.md
+              - 'M5.10. Test the boot with testimage and the parser with ptest': yocto/05-release/26-tests.md
       - Boost.Python: boost-python/README.md
       - workctl: workctl/index.md
   - PL:
@@ -101,48 +101,48 @@ nav:
       - Projekty: pl/projekty/index.md
       - Yocto:
           - Mapa kursu: pl/yocto/index.md
-          - '1. Fundamenty':
-              - '1. Fundamenty': pl/yocto/01-foundations/index.md
-              - '0. Skąd się biorą notowania': pl/yocto/01-foundations/00-quotes.md
-              - '1. Wymagania hosta': pl/yocto/01-foundations/01-host.md
-              - '2. Cache pobrań i cache stanu współdzielonego': pl/yocto/01-foundations/02-caches.md
-              - '3. Pierwszy obraz: core-image-minimal i runqemu': pl/yocto/01-foundations/03-first-image.md
+          - 'M1. Fundamenty':
+              - Lista lekcji: pl/yocto/01-foundations/index.md
+              - 'M1.01. Skąd się biorą notowania': pl/yocto/01-foundations/00-quotes.md
+              - 'M1.02. Wymagania hosta': pl/yocto/01-foundations/01-host.md
+              - 'M1.03. Cache pobrań i cache stanu współdzielonego': pl/yocto/01-foundations/02-caches.md
+              - 'M1.04. Pierwszy obraz: core-image-minimal i runqemu': pl/yocto/01-foundations/03-first-image.md
               - 'M1. Uruchom core-image-minimal w QEMU': pl/yocto/01-foundations/milestone.md
-          - '2. Własna warstwa i aplikacja':
-              - '2. Własna warstwa i aplikacja': pl/yocto/02-service/index.md
-              - '4. Własna warstwa: create-layer i layer.conf': pl/yocto/02-service/04-layer.md
-              - '5. Receptura odbiornika C++': pl/yocto/02-service/05-receiver.md
-              - '6. Licencje': pl/yocto/02-service/06-licenses.md
-              - '7. systemd': pl/yocto/02-service/07-systemd.md
-              - '8. Zależności, PACKAGECONFIG, pakiety -dev i -dbg': pl/yocto/02-service/08-packages.md
-              - '9. Usługi bez roota': pl/yocto/02-service/09-users.md
+          - 'M2. Własna warstwa i aplikacja':
+              - Lista lekcji: pl/yocto/02-service/index.md
+              - 'M2.01. Własna warstwa: create-layer i layer.conf': pl/yocto/02-service/04-layer.md
+              - 'M2.02. Receptura odbiornika C++': pl/yocto/02-service/05-receiver.md
+              - 'M2.03. Licencje': pl/yocto/02-service/06-licenses.md
+              - 'M2.04. systemd': pl/yocto/02-service/07-systemd.md
+              - 'M2.05. Zależności, PACKAGECONFIG, pakiety -dev i -dbg': pl/yocto/02-service/08-packages.md
+              - 'M2.06. Usługi bez roota': pl/yocto/02-service/09-users.md
               - 'M2. Uruchom udp-listener przy starcie systemu': pl/yocto/02-service/milestone.md
-          - '3. Produkt':
-              - '3. Produkt': pl/yocto/03-product/index.md
-              - '10. Ćwiczenie: generator, FIFO, parser i ekran': pl/yocto/03-product/10-fifo.md
-              - '11. Ćwiczenie: kolektor HTTPS z libcurl': pl/yocto/03-product/11-https.md
-              - '12. Ćwiczenie: dwa obrazy i ich pliki kas': pl/yocto/03-product/12-images.md
+          - 'M3. Produkt':
+              - Lista lekcji: pl/yocto/03-product/index.md
+              - 'M3.01. Ćwiczenie: generator, FIFO, parser i ekran': pl/yocto/03-product/10-fifo.md
+              - 'M3.02. Ćwiczenie: kolektor HTTPS z libcurl': pl/yocto/03-product/11-https.md
+              - 'M3.03. Ćwiczenie: dwa obrazy i ich pliki kas': pl/yocto/03-product/12-images.md
               - 'M3. Wyświetl notowania z obu źródeł': pl/yocto/03-product/milestone.md
-          - '4. Dostosowanie systemu':
-              - '4. Dostosowanie systemu': pl/yocto/04-system/index.md
-              - '13. Opcja: system plików root tylko do odczytu': pl/yocto/04-system/13-read-only.md
-              - '14. Zmiana receptury z innej warstwy: .bbappend': pl/yocto/04-system/14-append.md
-              - '15. Fragment konfiguracji kernela .cfg': pl/yocto/04-system/15-kernel.md
-              - '16. Druga architektura i cache stanu współdzielonego': pl/yocto/04-system/16-arm64.md
+          - 'M4. Dostosowanie systemu':
+              - Lista lekcji: pl/yocto/04-system/index.md
+              - 'M4.01. Opcja: system plików root tylko do odczytu': pl/yocto/04-system/13-read-only.md
+              - 'M4.02. Zmiana receptury z innej warstwy: .bbappend': pl/yocto/04-system/14-append.md
+              - 'M4.03. Fragment konfiguracji kernela .cfg': pl/yocto/04-system/15-kernel.md
+              - 'M4.04. Druga architektura i cache stanu współdzielonego': pl/yocto/04-system/16-arm64.md
               - 'M4. Uruchom oba obrazy na ARM64': pl/yocto/04-system/milestone.md
-          - '5. Workflow i wydanie':
-              - '5. Workflow i wydanie': pl/yocto/05-release/index.md
-              - '17. devtool: edycja, build i wdrożenie': pl/yocto/05-release/17-devtool.md
-              - '18. SDK dla programistów aplikacji': pl/yocto/05-release/18-sdk.md
-              - '19. Manifesty, raporty licencji i SBOM': pl/yocto/05-release/19-sbom.md
-              - '20. Ten sam produkt w Buildroocie': pl/yocto/05-release/20-buildroot.md
-              - '21. Typowe błędy': pl/yocto/05-release/21-errors.md
-              - '22. Konfiguracja deweloperska i produkcyjna': pl/yocto/05-release/22-production.md
-              - '23. Yocto a Buildroot': pl/yocto/05-release/23-comparison.md
-              - '24. Dalsza lektura': pl/yocto/05-release/24-reading.md
+          - 'M5. Workflow i wydanie':
+              - Lista lekcji: pl/yocto/05-release/index.md
+              - 'M5.01. devtool: edycja, build i wdrożenie': pl/yocto/05-release/17-devtool.md
+              - 'M5.02. SDK dla programistów aplikacji': pl/yocto/05-release/18-sdk.md
+              - 'M5.03. Manifesty, raporty licencji i SBOM': pl/yocto/05-release/19-sbom.md
+              - 'M5.04. Ten sam produkt w Buildroocie': pl/yocto/05-release/20-buildroot.md
+              - 'M5.05. Typowe błędy': pl/yocto/05-release/21-errors.md
+              - 'M5.06. Konfiguracja deweloperska i produkcyjna': pl/yocto/05-release/22-production.md
+              - 'M5.07. Yocto a Buildroot': pl/yocto/05-release/23-comparison.md
+              - 'M5.08. Dalsza lektura': pl/yocto/05-release/24-reading.md
               - 'M5. Sprawdź wydanie, SBOM i wersję Buildroot': pl/yocto/05-release/milestone.md
-              - 'M5.1. Aktualizacja udp-listener bez ponownego budowania obrazu': pl/yocto/05-release/25-updates.md
-              - 'M5.2. Test rozruchu w testimage i parsera w ptest': pl/yocto/05-release/26-tests.md
+              - 'M5.09. Aktualizacja udp-listener bez ponownego budowania obrazu': pl/yocto/05-release/25-updates.md
+              - 'M5.10. Test rozruchu w testimage i parsera w ptest': pl/yocto/05-release/26-tests.md
       - Boost.Python: pl/boost-python/index.md
       - workctl: pl/workctl/index.md
 
