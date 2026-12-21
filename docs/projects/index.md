@@ -8,7 +8,7 @@ Directory of public repositories, engineering tools, and R&D work.
 
 Hands-on course for C++ developers new to Yocto. You build a quote terminal in your own layer `meta-przestaw`: a C++20 receiver with a systemd unit, a Python screen and two images (UDP and HTTPS feeds) for `qemux86-64` and `qemuarm64`. The course uses Yocto Project 6.0 Wrynose (LTS) with kas and packages the same sources with Buildroot for comparison. The examples live in the `content/yocto` submodule.
 
-- **Code (standalone repo):** [przestaw/yocto-tutorial](https://github.com/przestaw/yocto-tutorial)
+- **Code (standalone repo):** [przestaw/yocto-tutorial](https://github.com/przestaw/yocto-tutorial/tree/master)
 - **Technologies:** Yocto Project, BitBake, kas, C++20, CMake, systemd, Python, QEMU, Buildroot
 - **Read on this site:** [Yocto for C++ developers](../yocto/)
 
