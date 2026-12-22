@@ -82,7 +82,7 @@ nav:
               - 'M4. Run both images on ARM64': yocto/04-system/milestone.md
           - 'M5. Workflow and release':
               - Lessons: yocto/05-release/index.md
-              - 'M5.01. devtool: edit, build and deploy': yocto/05-release/17-devtool.md
+              - 'M5.01. devtool: edit, build and test in QEMU': yocto/05-release/17-devtool.md
               - 'M5.02. SDK for application developers': yocto/05-release/18-sdk.md
               - 'M5.03. Manifests, license reports and SBOM': yocto/05-release/19-sbom.md
               - 'M5.04. The same product in Buildroot': yocto/05-release/20-buildroot.md
@@ -132,7 +132,7 @@ nav:
               - 'M4. Uruchom oba obrazy na ARM64': pl/yocto/04-system/milestone.md
           - 'M5. Workflow i wydanie':
               - Lista lekcji: pl/yocto/05-release/index.md
-              - 'M5.01. devtool: edycja, build i wdrożenie': pl/yocto/05-release/17-devtool.md
+              - 'M5.01. devtool: edycja, budowanie i próba w QEMU': pl/yocto/05-release/17-devtool.md
               - 'M5.02. SDK dla programistów aplikacji': pl/yocto/05-release/18-sdk.md
               - 'M5.03. Manifesty, raporty licencji i SBOM': pl/yocto/05-release/19-sbom.md
               - 'M5.04. Ten sam produkt w Buildroocie': pl/yocto/05-release/20-buildroot.md
